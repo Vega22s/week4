@@ -20,7 +20,9 @@ class Basic extends StatelessWidget {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: null,
+        onPressed: () {
+          debugPrint('test');
+        },
         backgroundColor: Colors.brown,
         child: Icon(Icons.add, color: Colors.white),
       ),
